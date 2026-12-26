@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Play my island",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/play.py",
+      "args": ["--file", "${file}"],
+      "console": "integratedTerminal",
+      "env": { "BLHS_PLAY_F5": "1" },
+      "noDebug": true
+    }
+  ]
+}

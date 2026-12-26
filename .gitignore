@@ -1,0 +1,16 @@
+__pycache__/
+# the three small files that make the play button work everywhere, see tools/button.py
+/*/**/grape.py
+/*/**/vine.py
+/*/**/minigame.py
+*.pyc
+.idea/
+.DS_Store
+node_modules/
+NIGHT-REPORT*.md
+python/
+.mine
+/.first
+old/
+download.json
+/.vscode/typings/
